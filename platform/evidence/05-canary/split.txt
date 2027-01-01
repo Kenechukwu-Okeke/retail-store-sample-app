@@ -1,0 +1,24 @@
+== weight to v2: 10% (measured over the last 60s, requests/second per pod)
+catalog-c5b75768f-cvsbd 41.58
+catalog-c5b75768f-kgs5c 40.13
+catalog-v2-648566fbb-67bbk 4.24
+catalog-v2-648566fbb-q9gxk 4.87
+share on v2: 10%
+== weight to v2: 20% (measured over the last 60s, requests/second per pod)
+catalog-c5b75768f-cvsbd 35.98
+catalog-c5b75768f-kgs5c 35.78
+catalog-v2-648566fbb-67bbk 9.04
+catalog-v2-648566fbb-q9gxk 8.8
+share on v2: 19.9%
+== weight to v2: 50% (measured over the last 60s, requests/second per pod)
+catalog-c5b75768f-cvsbd 21.87
+catalog-c5b75768f-kgs5c 22
+catalog-v2-648566fbb-67bbk 23.09
+catalog-v2-648566fbb-q9gxk 23.22
+share on v2: 51.4%
+== weight to v2: 100% (measured over the last 60s, requests/second per pod)
+catalog-c5b75768f-cvsbd 0
+catalog-c5b75768f-kgs5c 0
+catalog-v2-648566fbb-67bbk 45.81
+catalog-v2-648566fbb-q9gxk 44.27
+share on v2: 100%

@@ -1,0 +1,23 @@
+{"ts":1798772757.665731,"level":"info","r":46,"file":"periodic.go","line":910,"msg":"T001 ended after 8m0.032138834s : 1800 calls. qps=3.7497489321698483"}
+{"ts":1798772757.668316,"level":"info","r":45,"file":"periodic.go","line":910,"msg":"T000 ended after 8m0.034725519s : 1800 calls. qps=3.7497287265080477"}
+{"ts":1798772757.669375,"level":"info","r":48,"file":"periodic.go","line":910,"msg":"T003 ended after 8m0.035786925s : 1800 calls. qps=3.749720435491675"}
+{"ts":1798772757.670119,"level":"info","r":84,"file":"periodic.go","line":910,"msg":"T007 ended after 8m0.036531649s : 1800 calls. qps=3.749714618211911"}
+{"ts":1798772757.670464,"level":"info","r":82,"file":"periodic.go","line":910,"msg":"T005 ended after 8m0.036881753s : 1800 calls. qps=3.7497118834426955"}
+{"ts":1798772757.678146,"level":"info","r":83,"file":"periodic.go","line":910,"msg":"T006 ended after 8m0.044559208s : 1800 calls. qps=3.7496519135009554"}
+{"ts":1798772757.678196,"level":"info","r":81,"file":"periodic.go","line":910,"msg":"T004 ended after 8m0.044619238s : 1800 calls. qps=3.7496514446037006"}
+{"ts":1798772757.679572,"level":"info","r":47,"file":"periodic.go","line":910,"msg":"T002 ended after 8m0.045987594s : 1800 calls. qps=3.7496407563401073"}
+Ended after 8m0.046045819s : 14400 calls. qps=29.997
+# target 50% 0.100726
+# target 75% 0.124847
+# target 90% 0.139697
+# target 99% 0.17247
+# target 99.9% 0.207643
+# target 50% 0.001
+# target 75% 0.004
+# target 90% 0.00602908
+# target 99% 0.00613375
+# target 99.9% 0.00614422
+Sockets used: 8 (for perfect keepalive, would be 8)
+Code 200 : 14400 (100.0 %)
+Response Header Sizes : count 14400 avg 245.46535 +/- 0.4988 min 245 max 246 sum 3534701
+All done 14400 calls (plus 8 warmup) 94.440 ms avg, 30.0 qps
