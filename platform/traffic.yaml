@@ -1,0 +1,43 @@
+# ui-live and catalog-svc span both versions, which the per-release chart Services cannot do.
+apiVersion: v1
+kind: Service
+metadata: {name: ui-live}
+spec:
+  selector: {app.kubernetes.io/name: ui}
+  ports: [{name: http, port: 80, targetPort: 8080}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: catalog-svc}
+spec:
+  selector: {app.kubernetes.io/name: catalog}
+  ports: [{name: http, port: 80, targetPort: 8080}]
+---
+apiVersion: networking.istio.io/v1
+kind: Gateway
+metadata: {name: store}
+spec:
+  selector: {istio: ingress}
+  servers:
+  - port: {number: 80, name: http, protocol: HTTP}
+    hosts: ["*"]
+---
+apiVersion: networking.istio.io/v1
+kind: DestinationRule
+metadata: {name: ui-live}
+spec:
+  host: ui-live
+  subsets:
+  - {name: blue, labels: {app.kubernetes.io/instance: ui-blue}}
+  - {name: green, labels: {app.kubernetes.io/instance: ui-green}}
+---
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata: {name: ui-live}
+spec:
+  hosts: ["*"]
+  gateways: [store]
+  http:
+  - match: [{headers: {x-preview: {exact: "true"}}}]
+    route: [{destination: {host: ui-live, subset: green}}]
+  - route: [{destination: {host: ui-live, subset: blue}}]
