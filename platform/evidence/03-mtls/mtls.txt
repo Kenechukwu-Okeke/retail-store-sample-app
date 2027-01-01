@@ -1,0 +1,10 @@
+$ curl from a pod outside the mesh (namespace default) -> expect failure
+curl: (56) Recv failure: Connection reset by peer
+HTTP 000
+
+$ curl from a pod inside the mesh with the wrong service account -> expect 403
+RBAC: access denied
+HTTP 403
+
+$ the site through the ingress gateway -> expect 200
+HTTP 200 /catalog

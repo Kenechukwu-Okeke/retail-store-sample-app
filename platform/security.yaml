@@ -1,0 +1,17 @@
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata: {name: default}
+spec:
+  mtls: {mode: STRICT}
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata: {name: catalog-from-ui}
+spec:
+  selector: {matchLabels: {app.kubernetes.io/name: catalog}}
+  rules:
+  - from:
+    - source:
+        principals:
+        - cluster.local/ns/store/sa/ui-blue
+        - cluster.local/ns/store/sa/ui-green
