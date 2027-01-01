@@ -1,0 +1,8 @@
+alertmanager:
+  enabled: false
+prometheus:
+  prometheusSpec:
+    podMonitorSelectorNilUsesHelmValues: false
+# Grafana segfaulted on start (exit 139) on this setup and is not needed: graphs come from the Prometheus UI.
+grafana:
+  enabled: false

@@ -1,0 +1,8 @@
+# Lower requests than the defaults (500m CPU, 2Gi) so the mesh fits on a 4-CPU laptop.
+pilot:
+  resources:
+    requests: {cpu: 100m, memory: 512Mi}
+global:
+  proxy:
+    resources:
+      requests: {cpu: 25m, memory: 96Mi}
